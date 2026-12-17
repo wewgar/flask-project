@@ -9,5 +9,20 @@ def index():
 def register():
     return render_template('register.html') # тех ком для stash
 
+<<<<<<< HEAD
 if __name__ == '__main__':
     app.run(debug=True)
+=======
+@app.route('/login')
+def login():
+    return render_template('login.html')
+
+
+@app.route("/test")
+def test():
+  return "Test route"
+
+
+if __name__ == "__main__":
+  app.run(debug=True)
+>>>>>>> feature-login-ui
